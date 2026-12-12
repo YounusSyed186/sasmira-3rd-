@@ -1,5 +1,0 @@
-allowBuilds:
-  esbuild: true
-  workerd: true
-minimumReleaseAgeExclude:
-  - lucide-react@1.91.0
