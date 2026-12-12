@@ -1,0 +1,43 @@
+.editorial-h1 {
+  font-family: var(--font-serif);
+  font-size: clamp(46px, 6vw, 108px);
+  line-height: 0.94;
+  letter-spacing: -0.035em;
+  font-weight: 400;
+}
+
+.editorial-h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(38px, 4.3vw, 76px);
+  line-height: 0.98;
+  letter-spacing: -0.025em;
+  font-weight: 400;
+}
+
+.editorial-h3 {
+  font-family: var(--font-serif);
+  font-size: clamp(30px, 3vw, 52px);
+  line-height: 1.04;
+  letter-spacing: -0.02em;
+  font-weight: 400;
+}
+
+.editorial-eyebrow {
+  font-family: var(--font-sans);
+  font-size: clamp(10px, 0.78vw, 12px);
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.editorial-body {
+  font-family: var(--font-sans);
+  font-size: clamp(15px, 1.1vw, 17.5px);
+  line-height: 1.62;
+  font-weight: 400;
+}
+
+.editorial-note-hand {
+  font-family: var(--font-hand);
+  font-weight: 500;
+}

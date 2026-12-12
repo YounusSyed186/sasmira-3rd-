@@ -1,0 +1,61 @@
+@layer components {
+  .paper-surface {
+    position: relative;
+    isolation: isolate;
+    background-color: var(--surface-color, var(--color-ivory));
+  }
+
+  .paper-surface::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: var(--surface-texture);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    opacity: var(--texture-opacity, 0.16);
+    mix-blend-mode: var(--texture-blend, overlay);
+    pointer-events: none;
+    z-index: -1;
+  }
+}
+
+.paper-charcoal {
+  --surface-color: var(--color-charcoal);
+  --surface-texture: url("/assets/sasmira/textures/paper-charcoal.webp");
+  --texture-opacity: 0.34;
+  --texture-blend: soft-light;
+}
+
+.paper-ivory {
+  --surface-color: var(--color-ivory);
+  --surface-texture: url("/assets/sasmira/textures/paper-ivory.webp");
+  --texture-opacity: 0.42;
+  --texture-blend: multiply;
+}
+
+.paper-forest {
+  --surface-color: var(--color-forest);
+  --surface-texture: url("/assets/sasmira/textures/paper-forest.webp");
+  --texture-opacity: 0.36;
+  --texture-blend: soft-light;
+}
+
+.paper-earth {
+  --surface-color: var(--color-earth);
+  --surface-texture: url("/assets/sasmira/textures/paper-earth.webp");
+  --texture-opacity: 0.38;
+  --texture-blend: soft-light;
+}
+
+.editorial-print-shadow {
+  box-shadow:
+    0 12px 28px -10px rgba(18, 18, 14, 0.38),
+    0 3px 8px -2px rgba(18, 18, 14, 0.22);
+}
+
+.editorial-print-shadow-light {
+  box-shadow:
+    0 14px 32px -12px rgba(36, 32, 24, 0.24),
+    0 3px 10px -2px rgba(36, 32, 24, 0.12);
+}

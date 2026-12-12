@@ -1,0 +1,41 @@
+:root {
+  /* Core Institutional Palette */
+  --color-charcoal: #272823;
+  --color-charcoal-deep: #20211D;
+
+  --color-ivory: #F0EBDD;
+  --color-ivory-light: #F7F2E7;
+  --color-paper: #E8DFCB;
+
+  --color-forest: #193B35;
+  --color-forest-deep: #102B26;
+  --color-forest-muted: #29473F;
+
+  --color-brass: #92713D;
+  --color-brass-light: #C4A36A;
+
+  --color-sage: #A5AD90;
+  --color-sage-dark: #768467;
+
+  --color-earth: #52463A;
+  --color-earth-deep: #3B3028;
+
+  /* Text Tokens */
+  --text-dark: #242620;
+  --text-muted: #5A554A;
+  --text-light: #F0EBDD;
+  --text-light-muted: #D7D2C5;
+
+  /* Hairlines */
+  --line-dark: rgba(36, 38, 32, 0.20);
+  --line-light: rgba(240, 235, 221, 0.30);
+
+  /* Layout */
+  --layout-max-width: 1800px;
+  --layout-gutter: clamp(20px, 5.5vw, 96px);
+
+  /* Fonts */
+  --font-serif: var(--font-instrument-serif), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-manrope), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-hand: var(--font-caveat), cursive;
+}
